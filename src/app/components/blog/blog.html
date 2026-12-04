@@ -1,0 +1,7 @@
+<div class="row g-4">
+  @for (item of items; track item.id) {
+    <div class="col-12 col-md-6 col-lg-4">
+      <blog-item [image]="item.image" [text]="item.text"></blog-item>
+    </div>
+  }
+</div>
