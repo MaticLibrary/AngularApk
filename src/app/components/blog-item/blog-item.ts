@@ -12,4 +12,5 @@ import { BlogItemText } from '../blog-item-text/blog-item-text';
 export class BlogItem {
   @Input() image?: string;
   @Input() text?: string;
+  @Input() id?: string;
 }
